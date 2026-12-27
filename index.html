@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover popular movies, explore genres, and find detailed information about your favorite films."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#141414" />
+
+    <title>Movie Finder | Discover Movies</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/app.js"></script>
+  </head>
+
+  <body>
+    <main>
+      <section class="hero-section" id="home">
+        <header class="site-header">
+          <a class="logo" href="./index.html" aria-label="IMDb Home">
+            <img src="./assets/icons/IMDB logo.svg" alt="IMDb" />
+          </a>
+
+          <form class="search-form" role="search">
+            <label for="movie-search" class="visually-hidden">
+              Search IMDb
+            </label>
+
+            <input
+              type="search"
+              id="movie-search"
+              name="query"
+              placeholder="Search IMDb"
+              autocomplete="off"
+            />
+
+            <button type="submit" aria-label="Search">
+              <img src="./assets/icons/Vector.svg" alt="" />
+            </button>
+          </form>
+
+          <nav class="main-nav" aria-label="Movie genres">
+            <button type="button" class="genres-button" aria-expanded="false">
+              <span>Genres</span>
+              <img src="./assets/icons/Arrow down.svg" alt="" />
+            </button>
+          </nav>
+        </header>
+
+        <div class="hero-content">
+          <h1>Dune: Part Two</h1>
+
+          <div class="movie-genres" aria-label="Movie genres">
+            <span>Action</span>
+            <span>Adventure</span>
+            <span>Drama</span>
+          </div>
+
+          <p class="movie-description">
+            Paul Atreides unites with Chani and the Fremen while seeking revenge
+            against the conspirators who destroyed his family.
+          </p>
+
+          <p class="movie-status">In theaters</p>
+        </div>
+
+        <div class="slider-dots" role="group" aria-label="Slider indicators">
+          <span class="active" aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="movies-section" id="movies">
+        <div class="movies-grid" id="movies-grid"></div>
+
+        <template id="movie-card-template">
+          <article class="movie-card">
+            <div class="movie-card__visual">
+              <img
+                class="movie-card__poster"
+                src="./assets/images/Poster.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+
+            <div class="movie-card__info">
+              <div class="movie-card__details">
+                <h3 class="movie-card__title"></h3>
+                <p class="movie-card__genres"></p>
+              </div>
+
+              <div class="movie-card__footer">
+                <div class="movie-card__rating">
+                  <img
+                    class="movie-card__star"
+                    src="./assets/icons/Icon.svg"
+                    alt=""
+                  />
+                  <span class="movie-card__score"></span>
+                </div>
+
+                <button class="movie-card__button" type="button">
+                  View Info
+                </button>
+              </div>
+            </div>
+          </article>
+        </template>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+  </body>
+</html>
