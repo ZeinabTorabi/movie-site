@@ -18,7 +18,9 @@ export const prepareMovies = (movies, genres) => {
       title: movie.title,
       genres: movieGenres,
       rating: movie.vote_average,
-      poster: `https://image.tmdb.org/t/p/w500${movie.poster_path}`,
+      poster: movie.poster_path
+        ? `https://image.tmdb.org/t/p/w500${movie.poster_path}`
+        : "./assets/images/Poster.svg",
     };
   });
 };
